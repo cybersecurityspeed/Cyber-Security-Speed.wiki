@@ -52,13 +52,15 @@ Each of these is a project in its own right, with dependencies, owners and deadl
 **Managing a Cyber Security Software Project**
 
 Many organizations searching for a cyber security software project approach are really dealing with security inside their own software development. [_**Cyber Security Speed**_](https://cybersecurityspeed.com/) offers several services that connect directly to this:
-Software Lifecycle Security and Software Assurance
+
+**Software Lifecycle Security and Software Assurance**
 
 Software lifecycle security is listed among the initiatives its project managers handle. The firm's Software Assurance Program is described as focusing on the early detection of code and application vulnerabilities.
 
 **Penetration Testing**
 
 The firm's PenTesting Program covers web, mobile and infrastructure testing, with the stated aim of identifying security issues before attackers do.
+
 **AI Security Governance**
 
 For teams building AI products, the company lists AI and LLM penetration testing, AI governance policies, EU AI Act readiness, secure AI development lifecycle integration and DevSecOps for AI and machine learning pipelines.
